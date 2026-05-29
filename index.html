@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании</title>
+    <style>
+        @font-face {
+            font-family: 'RAYDIS';
+            src: url('RAYDIS.otf');
+            font-weight: bold;
+            font-style: normal;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            color: rgb(56, 127, 136);
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+        header h1 {
+            font-size: 64px;
+            font-family: 'RAYDIS';
+            margin: 0;
+        }
+        header .logo-img {
+            width: 200px;
+        }
+        .about {
+            background-color: rgb(56, 127, 136);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+        .about h2 {
+            font-family: 'RAYDIS';
+            font-size: 96px;
+            padding: 0;
+            margin: 0;
+        }
+        .about .p1 {
+            font-size: 48px;
+            text-align: center;
+        }
+        .about .p2 {
+            font-size: 36px;
+            text-align: center;
+        }
+        .about a {
+            color: white;
+            cursor: pointer;
+        }
+        .products {
+            color: rgb(56, 127, 136);
+        }
+        .products h2 {
+            font-size: 128px;
+            font-family: 'RAYDIS';
+            text-align: center;
+        }
+        .products-list {
+            padding-left: 0;
+            margin-left: 0;
+        }
+        .products-list li {
+            font-size: 42px;
+        }
+        .products-list li:hover {
+            transform: scale(1.1);
+            background-color: rgba(56, 127, 136, 0.5);
+            border-radius: 20px;
+        }
+        .products-list img {
+            width: 400px;
+            height: 250px;
+            vertical-align: middle;
+        }
+        .products-list img:hover {
+            transform: scale(1.2);
+        }
+        .indicators {
+            background-color: rgb(56, 127, 136);
+            color: white;
+            border-radius: 0;
+            text-align: center;
+        }
+        .indicators h2 {
+            font-size: 81px;
+            text-align: center;
+            font-family: 'RAYDIS';
+            padding: 15px;
+        }
+        .indicators p {
+            font-size: 42px;
+        }
+        .col-3 {
+            display: inline-block;
+            width: 33%;
+            vertical-align: top;
+        }
+        .col-3:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+        }
+        .col-3 h2 {
+            white-space: nowrap;
+            font-size: 64px;
+        }
+
+        footer {
+            background-color: rgb(14, 42, 51);
+            text-align: center;
+            padding: 20px;
+        }
+        footer p {
+            opacity: 0.4;
+            color: white;
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .factory {
+            width: 100%;
+        }
+        .menu {
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            margin: 0 auto;   
+            background: white;
+            border-radius: 60px;
+            padding: 12px 28px;
+            width: 435px;
+        }
+        .menu:hover {
+            transform: scale(1.2); 
+            transition: 2s;
+        }
+        .menu-item {
+            display: flex;
+            align-items: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 5%;
+            margin: 0 12px;
+            position: relative;
+        }
+        .menu-item.active {
+            box-shadow: 0 0 0 3px rgb(56, 127, 136);
+        }
+        .menu-item img {
+            width: 55px;
+            height: 55px;
+            object-fit: cover; 
+        }
+        .menu-item:hover img {
+            transform: scale(1.5);
+            transition: 0.5s;
+        }
+
+        #toTop {
+            position: fixed;
+            bottom: 100px;   
+            right: 20px;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #toTop img {
+            width: 45px;
+            height: 45px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Казаньоргсинтез</h1>
+        <img src="logo.png" class="logo-img">
+    </header>
+    <div class="about">
+        <h2>О нас</h2>
+        <p class="p1">
+            <b>Казаньоргсинтез</b> - единственный российский производитель поликарбонатов, сэвилена, металлоценового полиэтилена – пластиков высокой прочности,
+            а также один из крупнейших в стране производителей полиэтиленов высокой и низкой плотности. Входит в Группу <a href="https://ru.wikipedia.org/wiki/Сибур">СИБУР</a>.
+        </p>
+        <p class="p2">Мы производим более <i>170</i> наименований продукции: различные марки поликарбонатов, полиэтилен высокой и низкой плотности, этаноламины и другие продукты органического синтеза.</p>
+    </div>
+
+    <img src="factory.jpg" class="factory">
+
+    <div class="products">
+        <h2>Продукция</h2>
+        <ul class="products-list">
+            <li><img src="полсрплот.png" alt=""> Полиэтилен средней плотности низкого давления</li>
+            <li><img src="полвысплот.png" alt=""> Полиэтилен высокой плотности низкого давления</li>
+            <li><img src="бимпол.png" alt=""> Бимодальный полиэтилен (тип ПЭ-100)</li>
+            <li><img src="линпол.png" alt=""> Линейный полиэтилен низкой плотности</li>
+            <li><img src="метпол.png" alt=""> Металлоценовый полиэтилен низкой плотности</li>
+            <li><img src="полнизплот.png" alt=""> Полиэтилен низкой плотности высокого давления</li>
+            <li><img src="сэвилен.png" alt=""> Сэвилен</li>
+            <li><img src="газы.png" alt=""> Газы</li>
+            <li><img src="поликарбонат.png" alt=""> Поликарбонат</li>
+            <li><img src="оргхим.png" alt=""> Продукция органической химии</li>
+        </ul>
+    </div>
+
+    <div class="indicators">
+        <h2>Ключевые показатели</h2>
+        <p>«Казаньоргсинтез» является одним из ведущих предприятий химической промышленности России и стратегически значимым производственным комплексом для экономики Республики Татарстан.</p>
+        <div class="col-3">
+            <h2>> 1 млн т.</h2>
+            <p>в год составляют мощности КОС по выпуску полиэтилена и поликарбоната</p>
+        </div>
+        <div class="col-3">
+            <h2>170</h2>
+            <p>наименований продукции</p>
+        </div>
+        <div class="col-3">
+            <h2>3 завода</h2>
+            <p>в структуре предприятия</p>
+        </div>
+    </div>
+
+    <footer>
+        <p><b>ПАО «Казаньоргсинтез»</b></p>
+        <p>© 2026 ПАО «СИБУР Холдинг»</p>
+    </footer>
+    <div class="menu">
+        <a href="index.html" class="menu-item active" title="О компании"><img src="factory.gif"></a>
+        <a href="news.html" class="menu-item" title="Новости"><img src="news.gif"></a>
+        <a href="currency.html" class="menu-item" title="Курс валюты"><img src="currency.gif"></a>
+        <a href="contacts.html" class="menu-item" title="Контактная информация"><img src="contacts.gif"></a>
+        <a href="video.html" class="menu-item" title="Видео"><img src="video.gif"></a>
+    </div>
+    <a href="#" id="toTop"><img src="up.gif"></a>
+</body>
+</html>

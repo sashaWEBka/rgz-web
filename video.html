@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Видео</title>
+    <style>
+        @font-face {
+            font-family: 'RAYDIS';
+            src: url('RAYDIS.otf');
+            font-weight: bold;
+            font-style: normal;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            color: rgb(56, 127, 136);
+            text-align: center;
+            padding: 40px 20px 20px;
+        }
+        header h1 {
+            font-size: 64px;
+            font-family: 'RAYDIS';
+            margin: 0;
+        }
+        header .logo-img {
+            width: 200px;
+        }
+        footer {
+            background-color: rgb(14, 42, 51);
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        footer p {
+            opacity: 0.4;
+            color: white;
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .menu {
+            position: fixed;
+            display: flex;
+            justify-content: center;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            margin: 0 auto;   
+            background: white;
+            border-radius: 60px;
+            padding: 12px 28px;
+            width: 435px;
+        }
+        .menu:hover {
+            transform: scale(1.2); 
+            transition: 2s;
+        }
+        .menu-item {
+            display: flex;
+            align-items: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 5%;
+            margin: 0 12px;
+            position: relative;
+        }
+        .menu-item.active {
+            box-shadow: 0 0 0 3px rgb(56, 127, 136);
+        }
+        .menu-item img {
+            width: 55px;
+            height: 55px;
+        }
+        .menu-item:hover img {
+            transform: scale(1.5);
+            transition: 0.5s;
+        }
+        #toTop {
+            position: fixed;
+            bottom: 100px;   
+            right: 20px;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #toTop img {
+            width: 45px;
+            height: 45px;
+        }
+        .video {
+            text-align: center;
+            padding: 0 20px;
+        }
+        .video h2 {
+            font-family: 'RAYDIS';
+            font-size: 48px;
+            color: rgb(56, 127, 136);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .video iframe {
+            width: 75%;
+            aspect-ratio: 720 / 405;  
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Казаньоргсинтез</h1>
+        <img src="logo.png" class="logo-img">
+    </header>
+
+    <div class="video">
+        <h2>Видео о продукции</h2>
+            <iframe src="https://rutube.ru/play/embed/e3c73be7e602e3aafde54e486b3269e4/?skinColor=ffffff&t=7" allow="clipboard-write; autoplay" allowfullscreen></iframe>
+    </div>
+
+    <footer>
+        <p><b>ПАО «Казаньоргсинтез»</b></p>
+        <p>© 2026 ПАО «СИБУР Холдинг»</p>
+    </footer>
+
+    <div class="menu">
+        <a href="index.html" class="menu-item" title="О компании"><img src="factory.gif"></a>
+        <a href="news.html" class="menu-item" title="Новости"><img src="news.gif"></a>
+        <a href="currency.html" class="menu-item" title="Курс валюты"><img src="currency.gif"></a>
+        <a href="contacts.html" class="menu-item" title="Контактная информация"><img src="contacts.gif"></a>
+        <a href="video.html" class="menu-item active" title="Видео"><img src="video.gif"></a>
+    </div>
+
+    <a href="#" id="toTop"><img src="up.gif"></a>
+</body>
+</html>
